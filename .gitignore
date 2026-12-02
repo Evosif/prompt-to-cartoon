@@ -1,0 +1,21 @@
+# Python virtual environment & caches
+.venv/
+__pycache__/
+*.py[cod]
+
+# Node dependencies
+node_modules/
+
+# Generated projects & heavy render outputs
+shorts/
+frames/
+stills/
+out/*.mp4
+*.wav
+
+# Secrets & OS junk
+.env
+.env.*
+*.key
+.DS_Store
+Thumbs.db

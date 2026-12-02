@@ -1,0 +1,9 @@
+{
+  "name": "pikiran-main-shorts",
+  "version": "1.0.0",
+  "description": "Vertical 2D-in-3D cartoon animation shorts workspace for Pikiran Main (@pikiranmain)",
+  "private": true,
+  "dependencies": {
+    "playwright": "^1.59.1"
+  }
+}
